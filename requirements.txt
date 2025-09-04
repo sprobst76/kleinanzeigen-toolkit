@@ -1,0 +1,14 @@
+
+python-dotenv
+pydantic>=2
+SQLAlchemy>=2
+fastapi
+uvicorn
+streamlit
+openai>=1.30
+pillow
+playwright
+apify-client
+httpx
+beautifulsoup4
+jinja2
